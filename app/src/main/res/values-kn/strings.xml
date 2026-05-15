@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ವಿರಾಸತ್-ನಮ್ಮ ಗೈಡ್</string>
+    <string name="discovery_title">ಕರ್ನಾಟಕದ ಗುಪ್ತ ರತ್ನಗಳು</string>
+    <string name="nearby_sites">ಹತ್ತಿರದ ಸ್ಥಳಗಳು</string>
+    <string name="site_details">ಸ್ಥಳದ ವಿವರಗಳು</string>
+    <string name="hidden_fact">ಗುಪ್ತ ಸತ್ಯ ಅನಾವರಣಗೊಂಡಿದೆ!</string>
+    <string name="scan_qr">QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
+    <string name="check_in">ಸ್ಥಳಕ್ಕೆ ಚೆಕ್-ಇನ್ ಮಾಡಿ</string>
+    <string name="checked_in">ಈಗಾಗಲೇ ಭೇಟಿ ನೀಡಲಾಗಿದೆ</string>
+    <string name="travel_passport">ಪ್ರವಾಸದ ಪಾಸ್‌ಪೋರ್ಟ್</string>
+    <string name="audio_guide">ಆಡಿಯೋ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="play_audio">ಆಡಿಯೋ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="pause_audio">ಆಡಿಯೋ ವಿರಾಮಗೊಳಿಸಿ</string>
+    <string name="back_to_discovery">ಹಿಂತಿರುಗಿ</string>
+    <string name="site_description">ವಿವರಣೆ</string>
+    <string name="historical_significance">ಐತಿಹಾಸಿಕ ಮಹತ್ವ</string>
+    <string name="architectural_significance">ವಾಸ್ತುಶಿಲ್ಪದ ಮಹತ್ವ</string>
+    <string name="unlocked_fact_message">ಅಭಿನಂದನೆಗಳು! ಈ ಸ್ಥಳದ ಗುಪ್ತ ದಂತಕಥೆಯನ್ನು ನೀವು ಕಂಡುಹಿಡಿದಿದ್ದೀರಿ.</string>
+</resources>

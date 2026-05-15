@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Base -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M40,160 L160,160 L160,180 L40,180 Z" />
+    <!-- Spire (Shikhara) -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M100,20 L60,160 L140,160 Z" />
+    <!-- Tiers -->
+    <path
+        android:fillColor="#B8860B"
+        android:pathData="M70,130 L130,130 L125,140 L75,140 Z M75,110 L125,110 L120,120 L80,120 Z M80,90 L120,90 L115,100 L85,100 Z" />
+    <!-- Kalasha (Top) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,5 C105,5 110,10 100,20 C90,10 95,5 100,5 Z" />
+</vector>

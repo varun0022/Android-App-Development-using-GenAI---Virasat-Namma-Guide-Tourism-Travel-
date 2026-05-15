@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Virasat-Namma Guide</string>
+    <string name="discovery_title">Hidden Gems of Karnataka</string>
+    <string name="nearby_sites">Sites Nearby</string>
+    <string name="site_details">Site Details</string>
+    <string name="hidden_fact">Hidden Fact Unlocked!</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="check_in">Check-in to Site</string>
+    <string name="checked_in">Already Visited</string>
+    <string name="travel_passport">Travel Passport</string>
+    <string name="audio_guide">Audio Guide</string>
+    <string name="play_audio">Play Audio</string>
+    <string name="pause_audio">Pause Audio</string>
+    <string name="back_to_discovery">Back to Discovery</string>
+    <string name="site_description">Description</string>
+    <string name="historical_significance">Historical Significance</string>
+    <string name="architectural_significance">Architectural Significance</string>
+    <string name="unlocked_fact_message">Congratulations! You discovered a hidden legend of this site.</string>
+</resources>
